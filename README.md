@@ -1,14 +1,16 @@
 # Retail Sales & Profit Analysis
 
+**[Open the live dashboard](https://ankitpatel-20.github.io/retail-sales-profit-analysis/)** · Use the top-right menu to compare online and offline sales by year.
+
 **Where should the sales team review pricing first?** Offline bikes generated $66.33 million in sales but lost an estimated $986,512 at standard cost. Across both channels, bikes were the largest contributor to gross profit. Looking only at category totals would hide the loss.
 
 This AI-assisted portfolio project uses fictional Microsoft AdventureWorks data. It simulates an analysis for a retail sales manager, a merchandise buyer and a finance analyst. It does not describe employment or realized savings.
 
-[Dashboard file](dashboards/Retail.html) · [Management brief](reports/brief.md) · [Executed notebook](notebooks/Retail.ipynb) · [SQL](sql/analysis.sql) · [Interview and portfolio kit](reports/portfolio.md)
+[Offline dashboard file](dashboards/Retail.html) · [Management brief](reports/brief.md) · [Executed notebook](notebooks/Retail.ipynb) · [SQL](sql/analysis.sql) · [Interview and portfolio kit](reports/portfolio.md)
 
 ![Dashboard for all channels](screenshots/view0.png)
 
-## Open the results on Windows
+## Open the results offline on Windows
 
 1. Extract the entire ZIP with **Extract All**. Double-click **dashboards → Retail.html**. Chrome or Edge can display the file offline. GitHub visitors should download the file first.
 2. Use the top-right dropdown. Select **Full period · Offline** and look at Bikes. Switch to Online to compare. Choose 2023 and 2024 for complete calendar years. Hover over chart marks for amounts. Use Ctrl and minus to zoom out on a small screen.
@@ -49,4 +51,4 @@ python -m venv .venv
 
 To explore interactively, run `.\.venv\Scripts\python.exe -m jupyter lab notebooks\Retail.ipynb`. SQLite is included with Python. Open data/retail.sqlite in any SQLite client and run sql/analysis.sql for independent exploration. The schema script recreates empty tables and is called by the builder before loading data.
 
-This is a frozen case study. Rebuilding replaces generated tables, CSV reports, quality notes and the dashboard. The notebook regenerates the figure. Screenshots and written conclusions describe this snapshot and require review if inputs change. Keep raw files and the Microsoft notice together. No credentials or hosted services are required.
+This is a frozen case study. Rebuilding replaces generated tables, CSV reports, quality notes and the dashboard. The notebook regenerates the figure. Screenshots and written conclusions describe this snapshot and require review if inputs change. Keep raw files and the Microsoft notice together. The offline version runs without credentials or hosted services. GitHub Pages serves a copy of dashboards/Retail.html as index.html on the gh-pages branch. Refresh that copy after rebuilding the dashboard to update the live site.
